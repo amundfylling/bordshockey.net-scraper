@@ -4861,7 +4861,7 @@
 0506/riga-cup,Vitalijs Kitovs,21,,,,,10000700,Local
 0506/riga-cup,Yanis Galuzo,47,240087,3241,RUS,API,176,ITHF
 0506/riga-cup,Yevhen Yukhnytsya,39,310086,3537,UKR,API,9310086,ITHF-only
-0506/riga-cup,Yuri Ivanov,53,240406,3727,RUS,API,9240406,ITHF-only
+0506/riga-cup,Yuri Ivanov,53,240406,3727,RUS,API,341,Exact
 0506/sommarcupen,Andreas Larsson,5,280298,298,SWE,API,3306,Exact
 0506/sommarcupen,Fredrik Långström,7,280564,564,SWE,API,9280564,ITHF-only
 0506/sommarcupen,Joakim Lundin,16,280327,327,SWE,API,1299,ITHF
@@ -9328,7 +9328,7 @@
 0809/moscow-cup,Yanis Galuzo,75,240087,3241,RUS,API,176,ITHF
 0809/moscow-cup,Yaroslav Timoshenko,41,241000,4305,RUS,API,4023,ScorpionName
 0809/moscow-cup,Yevhen Levdansky,68,310316,3292,UKR,API,511,ITHF
-0809/moscow-cup,Yuriy Ivanov,65,240406,3727,RUS,API,9240406,ITHF-only
+0809/moscow-cup,Yuriy Ivanov,65,240406,3727,RUS,API,341,Fuzzy
 0809/moscow-cup,Yuriy Popov,41,240265,3900,RUS,API,2385,ITHF
 0809/moscow-cup,Yuriy Prostakov,41,240547,3277,RUS,API,1376,ITHF
 0809/moscow-cup,Yuriy Verbitskiy,42,240651,4065,RUS,API,3911,ITHF
@@ -12341,7 +12341,7 @@
 1011/riga-cup,Vladislav Trofimov,42,90038,3414,EST,API,9877,ITHF
 1011/riga-cup,Vyacheslav Potehin,42,240266,3723,RUS,API,627,ITHF
 1011/riga-cup,Yanis Galuzo,61,240087,3241,RUS,API,176,ITHF
-1011/riga-cup,Yuriy Ivanov,42,240406,3727,RUS,API,9240406,ITHF-only
+1011/riga-cup,Yuriy Ivanov,42,240406,3727,RUS,API,341,Fuzzy
 1011/riga-cup,Zygimantas Bagonas,40,656255,5763,LTU,API,9656255,ITHF-only
 1011/smalandsligan-1,Calle Abrahamsson,14,659991,1890,SWE,API,9659991,ITHF-only
 1011/smalandsligan-1,Hampus Cedervall,12,655784,2046,SWE,API,9655784,ITHF-only
@@ -14947,7 +14947,7 @@
 1213/moscow-cup,Andrei Kniaziuk,37,30005,3254,BLR,API,456,ITHF
 1213/moscow-cup,Andrey Bezrukov,18,653317,,,Name,879,Exact
 1213/moscow-cup,Andrey Chaplygin,37,659127,3441,RUS,API,1984,ITHF
-1213/moscow-cup,Andrey Erhcov,37,658284,5950,RUS,API,9658284,ITHF-only
+1213/moscow-cup,Andrey Erhcov,37,658284,5950,RUS,API,376,Fuzzy
 1213/moscow-cup,Andrey Kolybelnikov,37,653262,4087,RUS,API,1022,Exact
 1213/moscow-cup,Andrey Ponomarev,36,658290,3508,RUS,API,1800,ITHF
 1213/moscow-cup,Andrey Titov,37,653605,4363,RUS,API,1136,ITHF
@@ -15106,7 +15106,7 @@
 1213/moscow-cup,Vyacheslav Patekhin,37,240266,3723,RUS,API,627,ITHF
 1213/moscow-cup,Yanis Galuzo,18,240087,3241,RUS,API,176,ITHF
 1213/moscow-cup,Yaroslav Timoshenko,37,241000,4305,RUS,API,4023,ScorpionName
-1213/moscow-cup,Yuriy Ivanov,37,240406,3727,RUS,API,9240406,ITHF-only
+1213/moscow-cup,Yuriy Ivanov,37,240406,3727,RUS,API,341,Fuzzy
 1213/moscow-cup,Yuriy Popov,36,240265,3900,RUS,API,2385,ITHF
 1213/moscow-cup,Yuriy Prostakov,51,240547,3277,RUS,API,1376,ITHF
 1213/moscow-cup,Yury Volik,36,656247,3576,RUS,API,1335,ITHF
